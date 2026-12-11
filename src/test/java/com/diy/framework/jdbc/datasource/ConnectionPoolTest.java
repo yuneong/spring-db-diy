@@ -1,4 +1,4 @@
-package com.diy.framework.jdbc;
+package com.diy.framework.jdbc.datasource;
 
 import lombok.extern.slf4j.Slf4j;
 import org.junit.jupiter.api.DisplayName;
@@ -12,7 +12,7 @@ import java.sql.Statement;
 import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.BlockingQueue;
 
-import static com.diy.framework.jdbc.ConnectionConst.*;
+import static com.diy.framework.jdbc.TestDbConst.*;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.junit.jupiter.api.Assertions.assertEquals;

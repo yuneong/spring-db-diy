@@ -1,8 +1,8 @@
 package com.diy.app.repository;
 
-import com.diy.app.Member;
+import com.diy.app.domain.Member;
 import com.diy.framework.context.annotation.Component;
-import com.diy.framework.jdbc.DataSource;
+import com.diy.framework.jdbc.datasource.DataSource;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 

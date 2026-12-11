@@ -1,4 +1,4 @@
-package com.diy.framework.jdbc;
+package com.diy.framework.jdbc.datasource;
 
 import lombok.extern.slf4j.Slf4j;
 import org.junit.jupiter.api.BeforeEach;
@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import java.sql.*;
 import java.util.NoSuchElementException;
 
-import static com.diy.framework.jdbc.ConnectionConst.*;
+import static com.diy.framework.jdbc.TestDbConst.*;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @Slf4j

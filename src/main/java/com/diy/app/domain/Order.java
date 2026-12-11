@@ -1,4 +1,4 @@
-package com.diy.app;
+package com.diy.app.domain;
 
 /**
  * 주문. 회원과의 연관관계 예제에 쓴다.

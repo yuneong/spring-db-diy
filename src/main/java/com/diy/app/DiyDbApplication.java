@@ -1,8 +1,9 @@
 package com.diy.app;
 
+import com.diy.app.domain.Member;
 import com.diy.app.repository.MemberRepository2;
 import com.diy.framework.context.ApplicationContext;
-import com.diy.framework.jdbc.DataSource;
+import com.diy.framework.jdbc.datasource.DataSource;
 
 import java.sql.Connection;
 import java.sql.SQLException;

@@ -1,4 +1,4 @@
-package com.diy.app;
+package com.diy.app.domain;
 
 /**
  * 회원. money 는 계좌 잔액이며 트랜잭션 예제(계좌 이체)에 쓴다.
